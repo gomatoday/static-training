@@ -1,1 +1,1 @@
-{"name":"STATIC TRAINING","short_name":"筋トレ","start_url":"./","display":"standalone","background_color":"#101923","theme_color":"#101923","lang":"ja"}
+{"name":"STATIC TRAINING","short_name":"筋トレ","start_url":"./","display":"standalone","background_color":"#101923","theme_color":"#101923","lang":"ja","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}],"scope":"./","id":"./"}
